@@ -8,159 +8,10 @@
     <link rel="icon" href="favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-    <meta name="robots" content="noindex">
-    <style>
-        :root {
-            --bg: #09090b;
-            --fg: #eceae6;
-            --muted: #a8a29e;
-            --dim: #78716c;
-            --brass: #c4a574;
-            --line: #27272a;
-            --surface: #18181b;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: Manrope, system-ui, sans-serif;
-            background: var(--bg);
-            color: var(--fg);
-            line-height: 1.65;
-            font-size: 15px;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { color: var(--brass); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .wrap { width: min(720px, 90%); margin-inline: auto; }
-        .top {
-            border-bottom: 1px solid var(--line);
-            padding-block: 1.1rem;
-            position: sticky;
-            top: 0;
-            background: color-mix(in srgb, var(--bg) 92%, transparent);
-            backdrop-filter: blur(10px);
-            z-index: 10;
-        }
-        .top nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-        }
-
-        .wordmark {
-            display: flex;
-            align-items: center;
-            font-weight: 700;
-            letter-spacing: .18em;
-            font-size: .95rem;
-            color: var(--fg);
-            font-family: Manrope, system-ui, sans-serif;
-            gap: 0;
-        }
-        .mark {
-            position: relative;
-            display: inline-block;
-            width: 1em;
-            height: 1.05em;
-            margin-right: .08em;
-        }
-        .mark::before, .mark::after {
-            position: absolute;
-            inset: 0;
-            content: "";
-        }
-        .mark::before {
-            background: linear-gradient(130deg, #f0f0f0, #7a7a80);
-            clip-path: polygon(0 8%, 28% 0, 49% 86%, 77% 4%, 100% 0, 51% 100%, 43% 93%);
-        }
-        .mark::after {
-            background: var(--brass);
-            clip-path: polygon(48% 12%, 55% 23%, 48% 33%, 40% 23%);
-        }
-
-        .back { color: var(--muted); font-size: 0.9rem; }
-        .back:hover { color: var(--fg); text-decoration: none; }
-        main { padding: 3rem 0 4rem; }
-        h1 {
-            font-family: "Instrument Serif", serif;
-            font-size: clamp(2rem, 5vw, 2.8rem);
-            font-weight: 400;
-            margin-bottom: 0.4rem;
-            letter-spacing: -0.02em;
-        }
-        .eyebrow {
-            color: var(--brass);
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 0.6rem;
-        }
-        .doc h2 {
-            font-size: 1.15rem;
-            font-weight: 600;
-            margin: 2.2rem 0 0.7rem;
-            color: var(--fg);
-        }
-        .doc p, .doc li { color: var(--muted); margin-bottom: 0.55rem; }
-        .doc ul { padding-left: 1.25rem; margin-bottom: 0.8rem; }
-        .doc li { margin-bottom: 0.35rem; }
-        .doc strong { color: var(--fg); font-weight: 600; }
-        .doc ol { padding-left: 1.25rem; margin-bottom: 0.8rem; color: var(--muted); }
-        .doc ol li { margin-bottom: 0.45rem; }
-
-        .foot {
-            border-top: 1px solid var(--line);
-            padding: 3rem 0 2.2rem;
-            background: #101012;
-        }
-        .foot-grid {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr 1fr 1fr;
-            gap: 2.5rem 2rem;
-        }
-        .foot-brand .wordmark {
-            margin-bottom: .85rem;
-            display: inline-flex;
-        }
-        .foot-copy {
-            color: var(--dim);
-            font-size: .85rem;
-            margin: 0 0 .35rem;
-        }
-        .foot-legal {
-            color: var(--dim);
-            font-size: .8rem;
-            line-height: 1.45;
-            margin: 0;
-        }
-        .foot-col {
-            display: flex;
-            flex-direction: column;
-            gap: .55rem;
-        }
-        .foot-col h4 {
-            margin: 0 0 .35rem;
-            font-size: .72rem;
-            font-weight: 600;
-            letter-spacing: .12em;
-            text-transform: uppercase;
-            color: var(--muted);
-        }
-        .foot-col a {
-            color: var(--dim);
-            font-size: .9rem;
-        }
-        .foot-col a:hover { color: var(--fg); text-decoration: none; }
-        @media (max-width: 800px) {
-            .foot-grid { grid-template-columns: 1fr 1fr; gap: 2rem 1.5rem; }
-        }
-        @media (max-width: 480px) {
-            .foot-grid { grid-template-columns: 1fr; }
-        }
-
-    </style>
+    <meta name="description" content="Публичная оферта проекта Veles AI.">
+    <link rel="stylesheet" href="veles.css">
 </head>
-<body class="is-loading">
+<body>
     <header class="top">
         <nav class="wrap">
             <a class="wordmark" href="index.html" aria-label="Veles"><i class="mark" aria-hidden="true"></i>ELES</a>
@@ -168,10 +19,22 @@
                 <a href="https://vbonqy-dev.github.io/" class="site-switch-item">Портфолио</a>
                 <a href="index.html" class="site-switch-item is-on">Veles AI</a>
             </div>
-            <a class="back" href="index.html">← На главную</a>
+            <div class="nav-links">
+                <a href="index.html#features">Возможности</a>
+                <a href="index.html#interface">Интерфейс</a>
+                <a href="index.html#pricing">Тарифы</a>
+                <a class="nav-out" href="https://t.me/VbonqyDeveloper/27">Telegram</a>
+            </div>
         </nav>
     </header>
-    <main><div class="wrap doc"><p class="eyebrow">Документы Veles AI</p><h1>Публичная оферта</h1><p>Условия предоставления простой (неисключительной) лицензии на программу для Windows «Veles AI». Редакция от 29 ноября 2026 года. Приём оплаты по этим условиям начнётся с открытия продаж в боте.</p><h2>Правообладатель и заключение договора</h2><p>Белоусов Павел Алексеевич, ИНН 212304787988, физическое лицо, применяющее налог на профессиональный доход. Оферта адресована покупателям во всех странах, где допускается использование программы и доступен предложенный способ оплаты. Покупатель знакомится с офертой и правилами использования до расчёта. Оплата выбранного тарифа означает полный акцепт. Договор заключается в момент оплаты. Несовершеннолетний совершает покупку в пределах своей дееспособности.</p><h2>Какие права получает покупатель</h2><p>Покупатель вправе установить программу на один ПК, записать её в память и запускать для личных и рабочих задач в любой стране. Один аккаунт привязывается к одному ПК. Исключительное право сохраняется у правообладателя. Лицензия не включает распространение экземпляров или выдачу сублицензий. Сохраняются права, прямо предоставленные законом.</p><h2>Цена и срок</h2><p>Размер разового лицензионного вознаграждения в рублях указан в разделе <a href="index.html#pricing">«Тарифы»</a> и в заказе до оплаты. Покупатель выбирает 30, 90, 180, 365 дней или тариф «Навсегда» на 100 лет. Срок начинается с активации в программе и ограничен сроком действия исключительного права. Доступность тарифа и цена определяются на момент заключения договора. Автосписаний нет. Новый ключ добавляет свой срок к остатку действующей лицензии. Если действующей лицензии нет, срок отсчитывается с новой активации.</p><h2>Оплата и выдача</h2><p>Покупатель открывает раздел «Тарифы» в Telegram-боте и оплачивает заказ по показанным реквизитам. Ключ поступает в чат бота в течение 24 часов с момента оплаты. По просьбе покупателя сообщение с ключом дублируется на email. Правообладатель вручную формирует чек НПД в приложении «Мой налог» и обеспечивает его передачу покупателю. При оплате электронным средством платежа чек формируется и передаётся в момент расчёта. При иных безналичных расчётах действует срок по ч. 3 ст. 14 Федерального закона № 422-ФЗ — не позднее 9-го числа следующего месяца.</p><h2>Настройка и сторонние сервисы</h2><p>Для использования нужен действующий аккаунт с активной лицензией либо активация ключа. Пользователь самостоятельно выбирает локальную модель или облачного провайдера. Плата за услуги провайдера в цену лицензии не входит. Системные требования опубликованы на <a href="index.html#requirements">странице программы</a>.</p><h2>Обращения и возврат</h2><p>Если ключ не пришёл или не активируется, сообщите номер заказа и опишите проблему. Поддержка проверит платёж, доставку и статус активации, поможет получить рабочий доступ. При двойной оплате одного заказа по вашему обращению возвращается лишний платёж. После доставки исправного ключа добровольный возврат только в связи с переменой решения не предусмотрен. Вы сохраняете все права и способы защиты, предоставленные применимым законом, в том числе при недостатках программы или нарушении срока выдачи. Обращения и претензии принимаются по адресу <a href="mailto:vbonqydev@gmail.com">vbonqydev@gmail.com</a>. Укажите требование и способ ответа. Требования исполняются в сроки, установленные применимым законом.</p><h2>Редакция и применимое право</h2><p>К оплаченному заказу применяются условия на момент оплаты. Дальнейшие изменения действуют для новых заказов. Применяется право РФ с сохранением обязательной защиты потребителя, предусмотренной применимым правом страны его проживания. Споры рассматриваются компетентным судом с сохранением предусмотренного законом выбора подсудности.</p><p><a href="oferta.html">Оферта</a> · <a href="agreement.html">Пользовательское соглашение</a> · <a href="privacy.html">Политика обработки данных</a> · <a href="delivery.html">Оплата и доставка</a></p></div></main>
+    <main class="legal-main"><article class="legal-content"><h1>Публичная оферта</h1><p class="legal-date">Обновлено <time datetime="2026-11-29">29 ноября 2026 года</time></p><p class="legal-intro">Условия предоставления простой (неисключительной) лицензии на программу для Windows «Veles AI». Приём оплаты по этим условиям начнётся с открытия продаж в боте.</p><h2>1. Правообладатель и заключение договора</h2><p><span class="clause">1.1.</span> Белоусов Павел Алексеевич, ИНН 212304787988, физическое лицо, применяющее налог на профессиональный доход. Оферта адресована покупателям во всех странах, где допускается использование программы и доступен предложенный способ оплаты. Покупатель знакомится с офертой и правилами использования до расчёта. Оплата выбранного тарифа означает полный акцепт. Договор заключается в момент оплаты. Несовершеннолетний совершает покупку в пределах своей дееспособности.</p>
+<h2>2. Какие права получает покупатель</h2><p><span class="clause">2.1.</span> Покупатель вправе установить программу на один ПК, записать её в память и запускать для личных и рабочих задач в любой стране. Один аккаунт привязывается к одному ПК. Исключительное право сохраняется у правообладателя. Лицензия не включает распространение экземпляров или выдачу сублицензий. Сохраняются права, прямо предоставленные законом.</p>
+<h2>3. Цена и срок</h2><p><span class="clause">3.1.</span> Размер разового лицензионного вознаграждения в рублях указан в разделе <a href="index.html#pricing">«Тарифы»</a> и в заказе до оплаты. Покупатель выбирает 30, 90, 180, 365 дней или тариф «Навсегда» на 100 лет. Срок начинается с активации в программе и ограничен сроком действия исключительного права. Доступность тарифа и цена определяются на момент заключения договора.</p><p><span class="clause">3.2.</span> Автосписаний нет.</p><p><span class="clause">3.3.</span> Новый ключ добавляет свой срок к остатку действующей лицензии.</p><p><span class="clause">3.4.</span> Если действующей лицензии нет, срок отсчитывается с новой активации.</p>
+<h2>4. Оплата и выдача</h2><p><span class="clause">4.1.</span> Покупатель открывает раздел «Тарифы» в Telegram-боте и оплачивает заказ по показанным реквизитам. Ключ поступает в чат бота в течение 24 часов с момента оплаты. По просьбе покупателя сообщение с ключом дублируется на email. Правообладатель вручную формирует чек НПД в приложении «Мой налог» и обеспечивает его передачу покупателю. При оплате электронным средством платежа чек формируется и передаётся в момент расчёта.</p><p><span class="clause">4.2.</span> При иных безналичных расчётах действует срок по ч. 3 ст. 14 Федерального закона № 422-ФЗ — не позднее 9-го числа следующего месяца.</p>
+<h2>5. Настройка и сторонние сервисы</h2><p><span class="clause">5.1.</span> Для использования нужен действующий аккаунт с активной лицензией либо активация ключа. Пользователь самостоятельно выбирает локальную модель или облачного провайдера. Плата за услуги провайдера в цену лицензии не входит. Системные требования опубликованы на <a href="index.html#requirements">странице программы</a>.</p>
+<h2>6. Обращения и возврат</h2><p><span class="clause">6.1.</span> Если ключ не пришёл или не активируется, сообщите номер заказа и опишите проблему. Поддержка проверит платёж, доставку и статус активации, поможет получить рабочий доступ.</p><p><span class="clause">6.2.</span> При двойной оплате одного заказа по вашему обращению возвращается лишний платёж.</p><p><span class="clause">6.3.</span> После доставки исправного ключа добровольный возврат только в связи с переменой решения не предусмотрен.</p><p><span class="clause">6.4.</span> Вы сохраняете все права и способы защиты, предоставленные применимым законом, в том числе при недостатках программы или нарушении срока выдачи.</p><p><span class="clause">6.5.</span> Обращения и претензии принимаются по адресу <a href="mailto:vbonqydev@gmail.com">vbonqydev@gmail.com</a>. Укажите требование и способ ответа. Требования исполняются в сроки, установленные применимым законом.</p>
+<h2>7. Редакция и применимое право</h2><p><span class="clause">7.1.</span> К оплаченному заказу применяются условия на момент оплаты. Дальнейшие изменения действуют для новых заказов. Применяется право РФ с сохранением обязательной защиты потребителя, предусмотренной применимым правом страны его проживания. Споры рассматриваются компетентным судом с сохранением предусмотренного законом выбора подсудности.</p>
+<h2>8. Как проверить условия заказа</h2><p><span class="clause">8.1.</span> До оплаты сверьте название тарифа и сумму в боте с разделом «Тарифы». Если они расходятся, обратитесь к правообладателю до перевода денег. Сохраните сведения о заказе и действующую редакцию оферты.</p><aside>Связаться с разработчиком<br><a href="mailto:vbonqydev@gmail.com">vbonqydev@gmail.com</a></aside></article></main>
     <footer class="foot">
         <div class="wrap foot-grid">
             <div class="foot-brand">
@@ -191,8 +54,8 @@
             <div class="foot-col">
                 <h4>Правовая информация</h4>
                 <a href="oferta.html">Публичная оферта</a>
-                <a href="agreement.html">Пользовательское соглашение</a>
-                <a href="privacy.html">Политика обработки персональных данных</a>
+                <a href="terms.html">Пользовательское соглашение</a>
+                <a href="privacy.html">Политика конфиденциальности</a>
                 <a href="delivery.html">Оплата и доставка</a>
             </div>
             <div class="foot-col">
@@ -203,18 +66,7 @@
             </div>
         </div>
     </footer>
-
-<div class="page-loader" id="page-loader" aria-hidden="true">
-    <div class="page-loader-inner">
-        <i class="mark mark-loader" aria-hidden="true"></i>
-        <span class="page-loader-text">Veles</span>
-    </div>
-</div>
-
-
-<script>
-(function(){var l=document.getElementById("page-loader");function h(){document.body.classList.remove("is-loading");if(l)l.classList.add("is-done");}if(document.readyState==="complete")setTimeout(h,280);else window.addEventListener("load",function(){setTimeout(h,280);});setTimeout(h,2200);document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;try{var u=new URL(a.href,location.href);if(u.origin===location.origin&&!a.target&&!e.metaKey&&!e.ctrlKey&&u.pathname!==location.pathname){e.preventDefault();document.body.classList.add("is-leaving");setTimeout(function(){location.href=a.href;},320);}}catch(err){}});})();
-</script>
+    
 
 </body>
 </html>
