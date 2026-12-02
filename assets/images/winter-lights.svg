@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="33" viewBox="0 0 240 33">
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="white" stop-opacity=".32"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="white" stop-opacity=".85"/>
+      <stop offset=".55" stop-color="white" stop-opacity=".08"/>
+      <stop offset="1" stop-color="black" stop-opacity=".26"/>
+    </linearGradient>
+    <g id="bulb">
+      <circle cy="8" r="12" fill="url(#halo)" opacity=".58"/>
+      <path d="M-2 3 Q-4 7 -2 11 Q0 15 2 11 Q4 7 2 3Z" fill="currentColor"/>
+      <path d="M-2 3 Q-4 7 -2 11 Q0 15 2 11 Q4 7 2 3Z" fill="url(#glass)"/>
+      <rect x="-2.5" y="-1" width="5" height="5" rx="1.2" fill="#4e5143"/>
+      <path d="M-1.4 1h3" stroke="#a6a08a" stroke-width=".7"/>
+    </g>
+  </defs>
+  <path d="M0 1 Q60 24 120 1 Q180 20 240 1" fill="none" stroke="#26392e" stroke-width="2.4"/>
+  <path d="M0 .5 Q60 23.5 120 .5 Q180 19.5 240 .5" fill="none" stroke="#88846a" stroke-width=".7"/>
+  <use href="#bulb" transform="translate(18 7) rotate(-13)" color="#ef996c"/>
+  <use href="#bulb" transform="translate(58 12) rotate(7)" color="#ffe397"/>
+  <use href="#bulb" transform="translate(99 8) rotate(15)" color="#8fd4aa"/>
+  <use href="#bulb" transform="translate(139 6) rotate(-9)" color="#f08887"/>
+  <use href="#bulb" transform="translate(181 10) rotate(-5)" color="#eac281"/>
+  <use href="#bulb" transform="translate(220 6) rotate(12)" color="#94c9da"/>
+</svg>

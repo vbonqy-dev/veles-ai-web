@@ -112,47 +112,6 @@
             line-height: 1.55;
         }
         .guide-callout strong { color: var(--fg); }
-        .guide-tip {
-            display: flex;
-            gap: .85rem;
-            align-items: flex-start;
-            margin: 1.15rem 0 1.25rem;
-            padding: 1.05rem 1.15rem;
-            border-radius: 12px;
-            background: #1c1c1f;
-            border: 1px solid var(--line);
-            border-left: 3px solid var(--brass);
-            color: var(--muted);
-            font-size: .9rem;
-            line-height: 1.55;
-        }
-        .guide-tip-icon {
-            flex-shrink: 0;
-            font-size: 1.15rem;
-            line-height: 1.4;
-        }
-        .guide-tip-body { min-width: 0; }
-        .guide-tip-title {
-            margin: 0 0 .4rem;
-            font-size: .95rem;
-            font-weight: 600;
-            color: var(--fg);
-        }
-        .guide-tip p {
-            margin: 0;
-            color: var(--muted);
-            font-size: .9rem;
-            line-height: 1.55;
-        }
-        .guide-tip code {
-            font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
-            font-size: .86em;
-            color: var(--brass);
-            background: #141416;
-            padding: .1em .35em;
-            border-radius: 4px;
-        }
-
         .subcards {
             display: grid;
             grid-template-columns: 1fr;
