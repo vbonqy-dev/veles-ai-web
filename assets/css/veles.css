@@ -1,5 +1,4 @@
 :root {
-    --winter: 1;
     color-scheme: dark;
     --bg: #09090b;
     --bg2: #101012;
@@ -286,16 +285,7 @@ input { accent-color: var(--brass); }
 }
 .preorder-text { color: var(--muted); font-size: .92rem; max-width: 42ch; }
 .tier-forever {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: 100%;
     border-color: #c4a57455;
-}
-@media (min-width: 561px) {
-    .tier-forever { width: calc((100% - .75rem) / 2); }
-}
-@media (min-width: 900px) {
-    .tier-forever { width: calc((100% - 2.25rem) / 4); }
 }
 .forever-note {
     margin: -.4rem 0 1rem;
@@ -305,6 +295,12 @@ input { accent-color: var(--brass); }
     border: 1px solid #c4a57433;
     color: var(--brass);
     font-size: .8rem;
+    line-height: 1.4;
+}
+.forever-hint {
+    margin: -.4rem 0 0;
+    color: var(--brass);
+    font-size: .85rem;
     line-height: 1.4;
 }
 .plan-main small s { color: var(--dim); }
@@ -568,25 +564,3 @@ body {
 .legal-content aside {background:var(--surface);border-left:3px solid var(--brass);margin-top:2em;padding:1em 1.25em;}
 
 .sale-pending {display:inline-block;color:var(--muted);font-size:.9rem;margin-block:.75rem;}
-
-@container style(--winter: 1) {
-    .top::after {
-        content: "";
-        position: absolute;
-        inset: 100% 0 auto;
-        height: 33px;
-        pointer-events: none;
-        background: url("../images/winter-lights.svg") center top / 240px 33px repeat-x;
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            z-index: 19;
-            pointer-events: none;
-            background: url("../images/winter-snow.svg") center / 100% 100% no-repeat;
-        }
-    }
-}
