@@ -1,0 +1,6 @@
+@import url("veles.css");
+body > header:not(.top), body > footer:not(.foot) { padding-block: 1rem; background: var(--bg2); }
+body > header:not(.top) nav, body > footer:not(.foot) .wrap, #links { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; }
+.brand img { width:1rem; margin-right:.35rem; }
+#menu { display:none; }
+footer:not(.foot) a { display:block; color:var(--brass); }

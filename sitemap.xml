@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://veles-assistant.ru/</loc></url><url><loc>https://veles-assistant.ru/download.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://veles-assistant.ru/</loc></url>
+  <url><loc>https://veles-assistant.ru/download.html</loc></url>
+  <url><loc>https://veles-assistant.ru/legal/oferta.html</loc></url>
+  <url><loc>https://veles-assistant.ru/legal/terms.html</loc></url>
+  <url><loc>https://veles-assistant.ru/legal/privacy.html</loc></url>
+  <url><loc>https://veles-assistant.ru/legal/delivery.html</loc></url>
+</urlset>
