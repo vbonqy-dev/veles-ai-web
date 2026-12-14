@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Новости Veles (Велес) — обновления ассистента для Windows</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+    <meta name="description" content="Новости и обновления Veles AI. Что изменилось в голосовом помощнике Велес для Windows, когда вышли новые версии и как они работают.">
+    <link rel="canonical" href="https://veles-assistant.ru/news.html">
+    <meta property="og:title" content="Новости Veles (Велес) — обновления ассистента для Windows">
+    <meta property="og:description" content="Новости и обновления Veles AI. Что изменилось в голосовом помощнике Велес для Windows, когда вышли новые версии и как они работают.">
+    <meta property="og:url" content="https://veles-assistant.ru/news.html">
+    <meta property="og:site_name" content="Veles">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://veles-assistant.ru/screens/veles-021.jpg">
+    <meta property="og:locale" content="ru_RU">
+    
+    <link rel="stylesheet" href="assets/css/veles.css">
+    <meta name="yandex-verification" content="6d03251835bb3615" />
+    <meta name="google-site-verification" content="riAPWJisvYSOrrVXkfQ_-UH2dvJGLSugHdg9-vq0Zpo" />
+    <link rel="stylesheet" href="assets/css/concept.css">
+</head>
+<body data-style="8"><header class="mast">
+    <a class="brand" href="index.html" aria-label="Veles — главная"><img src="assets/images/logo-white.png" alt="">ELES</a>
+    <nav aria-label="Навигация">
+        <a href="news.html" aria-current="page">Новости</a>
+        <a href="index.html#pricing">Тарифы</a>
+        <a href="index.html#faq">Вопросы</a>
+    </nav>
+</header><main class="journal wrap">
+    <h1>Новости<span aria-hidden="true">✳</span></h1>
+    <div id="feed">
+        <article id="v022">
+            <time datetime="2026-12-13T11:59:52+03:00">13 декабря 2026</time>
+            <div>
+                <h2>Veles 0.0.22-beta</h2>
+                <p>Теперь важные чаты можно закрепить. После перезапуска Велес помнит, какую модель вы выбрали для каждого диалога, и возвращает неотправленные черновики.</p>
+                <p>Пока модель печатает, можно спокойно читать переписку выше. Ответ появляется в одном сообщении, а рассуждения отображаются отдельно. Дополнительные модели тоже получили доступ к инструментам Велеса.</p>
+            </div>
+        </article>
+        <article id="v021">
+            <time datetime="2026-12-13T01:50:52+03:00">13 декабря 2026</time>
+            <div>
+                <h2>Veles 0.0.21-beta</h2>
+                <p>Велес заговорил новым голосом Supertonic 3 M2. В наших тестах загрузка голоса заняла 0,97 секунды. Раньше на это уходило 21,1 секунды.</p>
+                <img loading="lazy" src="screens/veles-021.jpg" width="800" height="502" alt="Главное окно Veles с плеером Яндекс Музыки и пользовательским фоном">
+                <p>Убрали скрытое окно Edge при веб-поиске. В тестах время запуска поиска сократилось с 4,09 до 0,16 секунды, а расход памяти — с 472 до 30 МБ.</p>
+                <p>Ускорили плеер, сгруппировали чаты по датам и разложили настройки по разделам. Теперь можно менять прозрачность панелей.</p>
+                <a href="https://t.me/VbonqyDeveloper/37">Пост в Telegram ↗</a>
+            </div>
+        </article>
+        <article id="early-access">
+            <time datetime="2026-12-06T10:00:00+03:00">6 декабря 2026 · 10:00 МСК</time>
+            <div>
+                <h2>Велес вышел в ранний доступ</h2>
+                <p>С 6 декабря Veles доступен для Windows 10 и 11. Попросите ассистента открыть программу, включить музыку или напомнить о встрече. Если говорить неудобно, напишите в чат.</p>
+                <img loading="lazy" src="screens/home.png" width="1700" height="1080" alt="Главный экран Велеса с погодой, показателями компьютера и музыкальным плеером">
+                <a href="download.html">Скачать Veles для Windows ↓</a>
+            </div>
+        </article>
+    </div>
+</main>
+<script>
+const feed = document.getElementById('feed')
+const stamp = item => Date.parse(item.querySelector('time')?.dateTime) || 0
+feed.append(...Array.from(feed.children).sort((a,b) => stamp(b) - stamp(a)))
+</script>
+<footer class="foot">
+        <div class="wrap foot-grid">
+            <div class="foot-brand">
+                <a class="wordmark" href="index.html" aria-label="Veles"><i class="mark" aria-hidden="true"></i>ELES</a>
+                <p class="foot-copy">© 2026 Veles · Vbonqy</p>
+                <p class="foot-legal">Самозанятый Белоусов Павел Алексеевич<br>ИНН: 212304787988</p>
+            </div>
+            <div class="foot-col">
+                <h4>Продукт</h4>
+                <a href="https://vbonqy-dev.github.io/">Портфолио</a>
+                <a href="index.html">Главная</a>
+                <a href="news.html">Новости</a>
+                <a href="index.html#features">Велес в деле</a>
+
+                <a href="index.html#pricing">Тарифы</a>
+                <a href="download.html">Скачать</a>
+            </div>
+            <div class="foot-col">
+                <h4>Правовая информация</h4>
+                <a href="legal/oferta.html">Публичная оферта</a>
+                <a href="legal/terms.html">Пользовательское соглашение</a>
+                <a href="legal/privacy.html">Политика конфиденциальности</a>
+                <a href="legal/delivery.html">Оплата и доставка</a>
+            </div>
+            <div class="foot-col">
+                <h4>Ссылки</h4>
+                <a href="https://t.me/VbonqyDeveloper" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://github.com/vbonqy-dev" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://t.me/velesassistant_bot?start=faq">Поддержка</a>
+            </div>
+        </div>
+    </footer></body></html>

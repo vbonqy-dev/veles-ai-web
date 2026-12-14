@@ -4,3 +4,5 @@ body > header:not(.top) nav, body > footer:not(.foot) .wrap, #links { display:fl
 .brand img { width:1rem; margin-right:.35rem; }
 #menu { display:none; }
 footer:not(.foot) a { display:block; color:var(--brass); }
+
+aside:has(a[href="oferta-2026-12-02.html"]){display:none}

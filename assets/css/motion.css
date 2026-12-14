@@ -1,19 +1,25 @@
-@media (prefers-reduced-motion: no-preference) {
-    html { scroll-behavior: smooth; }
-    .hero-frame { animation: frame-in .85s cubic-bezier(.2,.7,.25,1) both; }
-    @supports (animation-timeline: view()) {
-        section h2, .feat, #pricing article {
-            animation: frame-in linear both;
-            animation-timeline: view();
-            animation-range: entry 0% entry 45%;
-        }
-    }
-    @media (hover: hover) {
-        .feat { transition: translate .28s ease, border-color .28s ease, background-color .28s ease; }
-        .feat:hover { translate: 0 -3px; }
-    }
+html {scroll-padding-top:90px}
+.hero {isolation:isolate;position:relative;overflow:clip}
+.hero::before {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 44% 69% at 75% 50%,#bb854127,transparent)}
+.voice-demo {position:absolute;bottom:1%;display:flex;align-items:center;gap:14px;color:var(--fg);background:#171512fa;padding:13px 19px;border:1px solid #c4a57466;border-radius:32px;box-shadow:0 14px 35px #0008;font-size:14px;max-width:100%}
+.voice-demo:hover {border-color:var(--brass)}
+.wave {display:flex;align-items:center;gap:3px;height:23px;color:var(--brass)}
+.wave i {width:2px;height:18px;border-radius:2px;background:currentColor}
+.wave i:nth-child(odd){height:9px}
+.wave i:nth-child(3n){height:14px}
+@media(max-width:700px){.voice-demo{bottom:-12px;font-size:12px;gap:8px;padding:9px 12px}.hero-art{margin-bottom:12px}}
+@media(prefers-reduced-motion:no-preference){
+ html {scroll-behavior:smooth}
+ .wave i {animation:pulse-bar .65s ease-in-out calc(-.19s * var(--n)) infinite alternate}
+ .hero h1,.hero .lead,.hero-actions,.hero-frame,.voice-demo {animation:arrive .74s cubic-bezier(.2,.8,.2,1) backwards}
+ .hero .lead{animation-delay:.09s}.hero-actions{animation-delay:.16s}.voice-demo{animation-delay:.32s}
+ .feat,.btn {transition:translate .25s,background-color .25s,border-color .25s}
+ .feat:hover,.btn:hover{translate:0 -4px;border-color:var(--brass)}
+ .feat {background-image:radial-gradient(200px circle at var(--x,-300px) var(--y,-300px),#c4a57419,transparent)}
+ .hero-frame {translate:var(--dx,0px) var(--dy,0px);transition:translate .5s ease-out,transform .5s ease-out}
+ @supports(animation-timeline:view()){
+  section h2,.feat,#pricing article,.preorder {animation:arrive linear backwards;animation-timeline:view();animation-range:entry 0% entry 45%}
+ }
 }
-@keyframes frame-in {
-    from { opacity: .55; transform: translateY(12px); }
-    to { opacity: 1; transform: translateY(0); }
-}
+@keyframes arrive {from{opacity:.1;translate:0 18px}}
+@keyframes pulse-bar {from{transform:scaleY(.32)}to{transform:scaleY(1.12)}}
