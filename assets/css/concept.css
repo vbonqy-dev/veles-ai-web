@@ -23,7 +23,7 @@ body,.top,.tier:not(.tier-hl),.preorder,.faq details{background:#000}
 .modes [aria-pressed=true] span,.modes button:hover span{opacity:1;transform:none}
 .deck button:hover,.modes button[aria-pressed=true],.more summary:hover{color:var(--brass)}
 .monitor{grid-area:1/2/3/3;border:1px solid var(--line2);align-self:start}
-.monitor img{width:100%;height:auto;display:block;aspect-ratio:4/3}
+.monitor img{width:100%;height:auto;display:block;aspect-ratio:36/23}
 .transport{display:flex;align-items:center;justify-content:space-between;padding:0 4%;border-top:1px solid var(--line)}
 .transport button{padding:15px 0;font:500 14px Golos,sans-serif}
 .spoken{min-height:160px}

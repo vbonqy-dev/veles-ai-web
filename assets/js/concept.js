@@ -10,7 +10,7 @@ let animate = !reduced.matches
 function display() {
     const data = buttons[selected].dataset
     const ext = animate && visible ? 'gif' : 'webp'
-    const url = 'assets/actions/' + data.action + '.' + ext
+    const url = 'assets/actions/' + data.action + '.' + ext + '?v=26'
     if (view.getAttribute('src') !== url) view.src = url
     view.alt = 'Пример команды ' + data.phrase
     play.textContent = animate ? 'Остановить Ⅱ' : 'Смотреть GIF ▷'
