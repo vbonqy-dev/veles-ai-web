@@ -3,15 +3,15 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Скачать Veles (Велес) для Windows 10 и 11</title>
+    <title>Скачать Veles для Windows и Veles Mobile для Android</title>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="assets/images/favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
-    <meta name="description" content="Скачайте Veles Assistant для Windows. Пошаговая инструкция по установке, активации и настройке голосового помощника Велес.">
+    <meta name="description" content="Скачайте Veles для Windows и Veles Mobile для Android. Инструкции по установке, настройке и подключению телефона.">
     <link rel="canonical" href="https://veles-assistant.ru/download.html">
-    <meta property="og:title" content="Скачать Veles (Велес) для Windows 10 и 11">
-    <meta property="og:description" content="Скачайте Veles Assistant для Windows. Пошаговая инструкция по установке, активации и настройке голосового помощника Велес.">
+    <meta property="og:title" content="Скачать Veles для Windows и Veles Mobile для Android">
+    <meta property="og:description" content="Скачайте Veles для Windows и Veles Mobile для Android. Инструкции по установке, настройке и подключению телефона.">
     <meta property="og:url" content="https://veles-assistant.ru/download.html">
     <meta property="og:site_name" content="Veles">
     <meta property="og:type" content="website">
@@ -39,6 +39,7 @@
                 <div class="dl-actions">
                     <a class="btn btn-fill" href="https://t.me/velesassistant_bot" target="_blank" rel="noopener">Купить ключ в Telegram</a>
                     <a class="btn btn-ghost" href="#download-bottom">Скачать установщик</a>
+                    <a class="btn btn-ghost" href="#android">Veles Mobile для Android</a>
                 </div>
             </div>
         </section>
@@ -209,12 +210,49 @@
         </section>
 
 
+        <section class="guide" id="android">
+            <div class="wrap">
+                <p class="eyebrow">Android 8.0 и новее</p>
+                <h2>Veles Mobile</h2>
+                <p class="guide-intro">Напишите Велесу с телефона, проверьте нагрузку ПК или добавьте напоминание. В настройках телефона выберите основную модель Велеса или другую из доступных на ПК. Диалог Veles Mobile виден на обоих устройствах. Основной чат ПК остаётся на компьютере.</p>
+                <article class="guide-block">
+                    <div class="guide-head">
+                        <span class="guide-num">QR</span>
+                        <h3>Как подключить телефон</h3>
+                    </div>
+                    <div class="guide-body">
+                        <ol>
+                            <li>Скачайте APK по ссылке ниже и откройте его системным установщиком Android. Понадобится разрешение на установку из выбранного источника. Не отключайте Play Защиту.</li>
+                            <li>Запустите активированный Veles 0.0.26 на Windows. В «Настройки» → «Расширения» войдите в Tailscale.</li>
+                            <li>Откройте Veles Mobile и войдите в ту же личную сеть под тем же пользователем. Tailscale уже встроен. Используйте свой аккаунт и подходящий <a href="https://tailscale.com/pricing">тариф</a>.</li>
+                            <li>На ПК нажмите «Подключить телефон». На телефоне выберите «Сканировать QR-код». Код действует две минуты. Если нет камеры, вставьте полное приглашение вручную. Никому его не пересылайте.</li>
+                        </ol>
+                        <details>
+                            <summary>Где подключить телефон в Windows</summary>
+                            <picture>
+                                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/phone-pc.png">
+                                <img src="assets/images/phone-pc.gif" loading="lazy" width="440" height="810" style="display:block;max-width:100%;height:auto;margin:1rem auto;border-radius:12px" alt="Окно Veles на ПК. В настройках выберите «Расширения», затем «Войти в Tailscale» и «Подключить телефон».">
+                            </picture>
+                        </details>
+                        <p>Привязка работает 24 часа. На ПК можно отозвать доступ в любой момент. Для новых ответов компьютер должен быть включён, а Велес запущен. Связь через мобильный интернет зависит от сети и настроек Tailscale.</p>
+                        <p>Кнопка «＋» во вкладке заметок или напоминаний создаёт запись на обоих устройствах. Для импорта событий откройте настройки телефона в Veles Mobile и выберите календари. Чтобы перенести заметку из другого приложения, поделитесь текстом с Veles Mobile и нажмите «Сохранить».</p>
+                        <p>Фоновые уведомления могут задерживаться. Чтобы получить файл или снимки мониторов, нажмите «＋» в чате и подтвердите запрос на ПК.</p>
+                        <p>Обновляйте приложение поверх установленного APK с GitHub. Когда Veles Mobile проверит подпись новой версии, для продолжения потребуется обновление. Подтвердите его в Android. После удаления приложения отзовите старую привязку на ПК и подключитесь заново. Если система сообщает об угрозе, прервите установку и обратитесь в поддержку.</p>
+                        <p><a href="legal/terms.html#mobile">Условия использования</a> · <a href="legal/privacy.html#mobile">Данные и разрешения</a></p>
+                    </div>
+                </article>
+                <div class="dl-actions">
+                    <a class="btn btn-fill" href="https://github.com/vbonqy-dev/veles-updates/releases/download/android-v0.0.26/Veles-Mobile-0.0.26.apk" rel="noopener">Скачать Veles Mobile 0.0.26 (.apk)</a>
+                </div>
+            </div>
+        </section>
+
         <section class="dl-bottom" id="download-bottom">
             <div class="wrap">
                 <p class="eyebrow">Файлы</p>
                 <h2>Скачать программу</h2>
                 <div class="dl-secondary">
-                    <a class="btn btn-ghost" href="https://github.com/vbonqy-dev/veles-updates/releases/latest/download/VelesSetup.exe" rel="noopener">Скачать установщик (.exe)</a>
+                    <a class="btn btn-ghost" href="https://github.com/vbonqy-dev/veles-updates/releases/download/v0.0.26/VelesSetup.exe" rel="noopener">Скачать установщик (.exe)</a>
                     <a class="btn btn-ghost" href="https://github.com/vbonqy-dev/veles-updates" target="_blank" rel="noopener">Скачать с GitHub</a>
                 </div>
                 <p class="dl-meta">Windows 10 / 11 · 64-бит</p>
